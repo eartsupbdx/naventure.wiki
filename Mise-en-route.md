@@ -21,4 +21,4 @@ Si ca marche, alors la diode bleue sera allumée, et tu peux alors partir à l'a
 ## Configuration du mode déconnecté
 
 En mode déconnecté, tu n'as pas de réglages à faire. Tu peux partir tout de suite à la recherche des plantes, fleurs et insectes de ton jardin, ou du parc le plus proche !
-Quand tu seras rentré à la maison, branches simplement ton Naventure sur la prise USB de ta box internet. Le voyant bleu va s'allumer: quand il est allumé appuie sur le bouton 'transférer'. Pendant le transfert, le voyant vert va clignoter. Quand il arrête de clignoter, cela veut dire que le transfert est fini, et que tu peux l'éteindre ou le laisser brancher pour qu'il se recharge.
+Quand tu seras rentré à la maison, branches simplement ton Naventure sur la prise USB de ton ordinateur. Le voyant bleu du Naventure va s'allumer: quand il est allumé appuie sur le bouton 'transférer'. Pendant le transfert, le voyant vert va clignoter. Quand il arrête de clignoter, cela veut dire que le transfert est fini, et que tu peux l'éteindre ou le laisser brancher pour qu'il se recharge.
