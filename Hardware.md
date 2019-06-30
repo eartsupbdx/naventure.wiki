@@ -1,9 +1,10 @@
-Le PCB:
+### Le PCB:
 
 ![](https://github.com/eartsupbdx/naventure/blob/master/docs/pcb_top_.png)
 ![](https://github.com/eartsupbdx/naventure/blob/master/docs/pcb_bottom_.png)
 
-L'alimentation:
+### L'alimentation:
+
 - Pololu 3.3V, 2.6A Step-Down Voltage Regulator D24V22F3 https://www.pololu.com/product/2857
 ![](https://a.pololu-files.com/picture/0J6802.600x480.jpg)
 
