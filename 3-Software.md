@@ -8,6 +8,8 @@ Si c'est le cas, alors on va soumettre l'image à Google Vision API, qui va renv
 L'API renvoie également les couleurs et d'autres métas données que nous n'utilisons pas.
 Si parmi les labels renvoyés par Google Vision API figurent 'INSECT' ou 'PLANT', alors l'image est validée: dès lors on la copie dans la bibliothèque de médias de wordpress avec la fonction wordpress wp_insert_attachment(), et on l'associe à l'utilisateur qui correspond à la clé API correspondante.
 
+Au passage, on envoie à l'objet (en réponse à la requête $_POST) un tableau JSON qui contient les labels, de manière à pouvoir les afficher sur l'écran de l'objet, et indiquer ainsi à l'enfant les mots-clés associés à sa découverte.
+
 Le processus est illustré ici : https://github.com/eartsupbdx/naventure/blob/master/docs/algo_schema.pdf
 
 Le fichier PHP et les fonctions utilisées sont visibles ici : https://github.com/eartsupbdx/naventure/blob/master/htdocs/naventure/detect.php
