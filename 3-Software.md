@@ -6,7 +6,7 @@ En PHP, on va d'abord vérifier que la requête $_POST contient une image (file)
 Si c'est le cas, alors on va soumettre l'image à Google Vision API, qui va renvoyer des LABELS, c'est à dire un ensemble de mots-clé qui la décrivent, classés par probabilité.
 
 L'API renvoie également les couleurs et d'autres métas données que nous n'utilisons pas.
-Si parmi les labels renvoyés par Google Vision API figurent 'INSECT' ou 'PLANT', alors l'image est validée: dès lors on la copie dans la bibliothèque de médias de wordpress avec la fonction wordpress wp_insert_attachment(), et on l'associe à l'utilisateur qui correspond à la clé API correspondante.
+Si parmi les labels renvoyés par Google Vision API figurent 'INSECT' ou 'PLANT', alors l'image est validée: dès lors on la copie dans la bibliothèque de médias de wordpress avec la fonction wordpress wp_insert_attachment() https://codex.wordpress.org/Function_Reference/wp_insert_attachment, et on l'associe à l'utilisateur qui correspond à la clé API correspondante.
 
 Au passage, on envoie à l'objet (en réponse à la requête $_POST) un tableau JSON qui contient les labels, de manière à pouvoir les afficher sur l'écran de l'objet, et indiquer ainsi à l'enfant les mots-clés associés à sa découverte.
 
