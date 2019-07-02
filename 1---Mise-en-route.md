@@ -3,6 +3,15 @@
 La première chose à faire pour utiliser ton Naventure est de créer un compte sur le site https://naventure.site
 Les seules informations vraiment nécessaires sont ton nom d'utilisateur et ton email.
 
+## Configuration
+
+Une fois inscrit, quand tu vas sur la page 'mon compte' du site web: https://naventure.site/mon-compte/, tu vois la 'clé API'.
+Notes-la bien, c'est ton identifiant unique qui va permettre à ton Naventure de publier les images dans ton profil.
+Ensuite, prends ton Naventure, appuies 15 secondes sur le bouton 'config/post' qui se trouve sur le dessus, à côté des LEDs : 
+Sur l'écran tu vois alors s'afficher 'Clé API ?'.
+Tu dois utiliser ce même bouton vert pour faire défiler les chiffres, et le bouton 'snap' pour valider et passer au chiffre suivant. Si tu t'es trompé, et que ton Naventure ne publie pas les images, alors tu peux recommencer cette étape.
+Demande à tes parents de t'aider si tu n'y arrives pas.
+
 ## Comment utiliser ton Naventure ?
 
 Il existe deux façon d'utiliser ton Naventure : 
