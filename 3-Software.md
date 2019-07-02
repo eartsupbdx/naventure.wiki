@@ -1,0 +1,13 @@
+Nous avons utilisé deux langages: PHP, pour la partie serveur, et JAVASCRIPT (nodejs) pour la partie objet.
+
+L'objet, équipé d'une caméra, et connecté au wifi d'un smartphone, va envoyer en base64 les images prises à un script PHP (template wordpress detect.php).
+
+En PHP, on va d'abord vérifier que la requête $_POST contient une image (file) et une clé API ($key).
+Si c'est le cas, alors on va soumettre l'image à Google Vision API, qui va renvoyer des LABELS, c'est à dire un ensemble de mots-clé qui la décrivent, classés par probabilité.
+
+L'API renvoie également les couleurs et d'autres métas données que nous n'utilisons pas.
+Si parmi les labels renvoyés par Google Vision API figurent 'INSECT' ou 'PLANT', alors l'image est validée: dès lors on la copie dans la bibliothèque de médias de wordpress avec la fonction wordpress wp_insert_attachment(), et on l'associe à l'utilisateur qui correspond à la clé API correspondante.
+
+Le processus est illustré ici : https://github.com/eartsupbdx/naventure/blob/master/docs/algo_schema.pdf
+
+Le fichier PHP et les fonctions utilisées sont visibles ici : https://github.com/eartsupbdx/naventure/blob/master/htdocs/naventure/detect.php
