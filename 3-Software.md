@@ -21,7 +21,7 @@ Activation de l'API :
 ![](https://github.com/eartsupbdx/naventure/blob/master/docs/02-activation_api_vision.png)
 
 Création du compte de service et restriction des requêtes : 
-![](https://github.com/eartsupbdx/naventure/blob/master/docs/03-creation_api_key.png)
+![](https://github.com/eartsupbdx/naventure/blob/master/docs/03-creation_api_key.png?raw=true)
 
 
 
