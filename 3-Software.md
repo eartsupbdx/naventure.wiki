@@ -12,6 +12,11 @@ Le processus est illustré ici : https://github.com/eartsupbdx/naventure/blob/ma
 
 Le fichier PHP et les fonctions utilisées sont visibles ici : https://github.com/eartsupbdx/naventure/blob/master/htdocs/naventure/detect.php
 
-Utiliser Google Vision API n'a pas été une mince affaire, car la procédure d'authentification, qui commence par la création d'un compte de service, et la génération d'une clé JSON a été assez complexe à comprendre.
+Utiliser Google Vision API n'a pas été une mince affaire, car la procédure d'authentification, qui commence par la création d'un compte de service, et la génération d'une clé JSON a été assez complexe à comprendre: 
+
 ![](https://github.com/eartsupbdx/naventure/blob/master/docs/01-creation_projet_cloud.png)
+![](https://github.com/eartsupbdx/naventure/blob/master/docs/02-activation_api_vision.png)
+![](https://github.com/eartsupbdx/naventure/blob/master/docs/03-creation_api_key.png)
+
+
 
