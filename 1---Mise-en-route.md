@@ -3,6 +3,8 @@
 La première chose à faire pour utiliser ton Naventure est de créer un compte sur le site https://naventure.site
 Les seules informations vraiment nécessaires sont ton nom d'utilisateur et ton email.
 
+Quand tu allumes ton Naventure, le démarrage prend du temps, environ 30 secondes. Pendant ce temps ne t'inquiètes pas et attends que la lumière bleue soit allumée.
+
 ## Configuration
 
 Une fois inscrit, quand tu vas sur la page 'mon compte' du site web: https://naventure.site/mon-compte/, tu vois la 'clé API'.
