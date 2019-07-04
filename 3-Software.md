@@ -1,4 +1,4 @@
-Nous avons utilisé deux langages: PHP, pour la partie serveur, et JAVASCRIPT (nodejs) pour la partie objet.
+Nous avons utilisé trois langages: PHP, pour la partie serveur, JAVASCRIPT (nodejs) pour la partie objet, et Python pour la partie afficheur e-Ink.
 
 L'objet, équipé d'une caméra, et connecté au wifi d'un smartphone, va envoyer en base64 les images prises à un script PHP (template wordpress detect.php).
 
